@@ -1,0 +1,12 @@
+[package]
+name = "aesthete-core"
+description = "Nouveau Aesthete's image engine: tiled layers, blending, adjustments, history, tools and file formats. No GUI."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rayon = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "gif", "tiff", "tga"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+roxmltree = "0.20"
